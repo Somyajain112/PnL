@@ -1,0 +1,12 @@
+{
+    "db_path": "./deribit_trades.db",
+    "deribit": {
+        "client_id": "2_MumNGT",
+        "client_secret": "T0LBKE8Dx9GOp3K-rfYnQ--m1ekrlt54ZEBNUyBNKfo",
+        "client_url": "wss://test.deribit.com/ws/api/v2",
+        "currencies": [
+            "BTC",
+            "ETH"
+        ]
+    }
+}
